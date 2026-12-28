@@ -47,7 +47,7 @@
 
 ## Установка
 
-1. Скачай APK из раздела [Releases](../../releases).
+1. Скачай готовый [APK KSEL V1.25](https://github.com/fourchinthehouse/KSEL-Launcher/releases/download/v1.25/ksel-debug.apk).
 2. Разреши установку из неизвестных источников.
 3. Установи APK и выбери **KSEL** в качестве приложения «Домой» по умолчанию.
 
@@ -55,9 +55,10 @@
 
  KSEL основан на [MonoLaunch](https://github.com/monobogdan/monolaunch) от monobogdan (лицензия MIT).
 
-## Сборка
+## Исходники и сборка
 
-Сборка выполняется через Android Gradle Plugin:
+Исходники собраны в стандартной структуре Android Studio. Для сборки откройте
+репозиторий как Gradle-проект или выполните:
 
 ```bash
 gradle assembleDebug
