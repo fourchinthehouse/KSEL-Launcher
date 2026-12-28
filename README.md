@@ -54,3 +54,13 @@
 > Текущая сборка — `V1.25`.
 
  KSEL основан на [MonoLaunch](https://github.com/monobogdan/monolaunch) от monobogdan (лицензия MIT).
+
+## Сборка
+
+Сборка выполняется через Android Gradle Plugin:
+
+```bash
+gradle assembleDebug
+```
+
+Готовый APK находится в `app/build/outputs/apk/debug/app-debug.apk`.
